@@ -1,0 +1,16 @@
+{
+  "name": "studymind-ai",
+  "version": "0.1.0",
+  "private": true,
+  "description": "AI-powered study platform: notes, summaries, quizzes, flashcards, analytics, and a RAG tutor.",
+  "workspaces": [
+    "frontend",
+    "backend"
+  ],
+  "scripts": {
+    "dev:frontend": "npm run dev --workspace=frontend",
+    "dev:backend": "npm run dev --workspace=backend",
+    "install:all": "npm install"
+  },
+  "license": "MIT"
+}
